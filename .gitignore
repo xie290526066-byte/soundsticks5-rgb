@@ -1,0 +1,20 @@
+# Python / Build / Venv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Machine-local device configuration (never commit personal MAC addresses)
+config/local.yaml
+
+# Logs & capture artifacts
+*.log
+*.zip
+*.pcap
+*.pcapng
+btsnoop*

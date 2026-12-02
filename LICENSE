@@ -1,0 +1,64 @@
+Non-Commercial Personal Use & Modification License
+非商业个人使用与自由魔改许可协议
+
+Copyright (c) 2026 soundsticks5-rgb Contributors. All rights reserved.
+
+========================================================================
+中文摘要（非正式参考，以英文条款为准）
+========================================================================
+1. 允许：任何个人或非营利学习者均可免费获取、运行、学习、研究、
+   二次开发与自由魔改本软件源码，并可在保留本声明的前提下进行非商业分享。
+2. 禁止商用：未经版权方书面授权，严禁将本软件及其衍生/魔改版本用于
+   任何商业用途，包括但不限于：商业部署、收费托管/SaaS 服务、打包出售、
+   商业外包交付、付费课程捆绑或任何直接/间接营利行为。
+3. 硬件与免责声明：本项目为社区逆向学习与个人桌面氛围控灯工具，与
+   Harman International / Harman Kardon 无任何官方关联；本软件按“现状（AS IS）”
+   提供，不附带任何明示或暗示担保。
+
+========================================================================
+License Terms
+========================================================================
+
+1. Grant of Non-Commercial License
+Subject to the terms and conditions of this License, the Copyright Holder
+hereby grants you a worldwide, royalty-free, non-exclusive, revocable
+license to use, copy, study, modify, customize, and redistribute this
+software and its source code solely for Personal and Non-Commercial Purposes.
+
+2. Permitted Uses (Personal & Modification Rights)
+You are expressly permitted to:
+  (a) Download, install, run, and self-host the software for your own
+      personal productivity, study, experimentation, or research;
+  (b) Modify, fork, customize, and build personal derivative works from
+      the source code;
+  (c) Share your non-commercial modifications publicly, provided that you
+      retain this copyright notice and this License verbatim and clearly
+      state that any derivative remains strictly non-commercial.
+
+3. Prohibition of Commercial Use
+You may NOT use the software, or any derivative or modified version of it,
+for any Commercial Purpose without prior written permission from the
+Copyright Holder. "Commercial Purpose" includes, without limitation:
+  (a) Selling, licensing, sublicensing, or renting the software or access
+      to it (including hosted SaaS, paid API wrappers, or paid bots);
+  (b) Deploying or operating the software as part of a commercial product,
+      enterprise/business workflow, paid consulting, or client delivery;
+  (c) Bundling the software into paid courses, paid membership packs, or
+      any revenue-generating distribution.
+
+4. Attribution & Notice Preservation
+All copies and substantial portions of the software must retain the above
+copyright notice and this License text.
+
+5. Trademark & Non-Affiliation Notice
+"Harman Kardon", "SoundSticks", and related marks are trademarks of their
+respective owners. This independent community project is not affiliated with,
+endorsed by, or sponsored by Harman International Industries, Incorporated.
+
+6. Disclaimer of Warranty & Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#131c31"/>
+    </linearGradient>
+    <linearGradient id="rgbGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff4d6d"/>
+      <stop offset="35%" stop-color="#ffb870"/>
+      <stop offset="70%" stop-color="#2ab9dc"/>
+      <stop offset="100%" stop-color="#7c5cff"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a243d"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="960" height="360" rx="18" fill="url(#bg)"/>
+  <rect x="24" y="18" width="912" height="4" rx="2" fill="url(#rgbGrad)" filter="url(#glow)"/>
+
+  <text x="480" y="54" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">
+    soundsticks5-rgb · Architecture Overview
+  </text>
+  <text x="480" y="76" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    Desktop RGB Sync (DDP v1) + CLI Controller → Strict Opcode Whitelist → BLE GATT (excelpoint.com)
+  </text>
+
+  <!-- Left Column: Sources -->
+  <rect x="36" y="106" width="230" height="92" rx="12" fill="url(#cardGrad)" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="151" y="135" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Desktop RGB Software</text>
+  <text x="151" y="157" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Artemis RGB · SignalRGB · WLED</text>
+  <text x="151" y="179" text-anchor="middle" fill="#38bdf8" font-family="Consolas, monospace" font-size="12">UDP DDP v1 → 127.0.0.1:4049</text>
+
+  <rect x="36" y="222" width="230" height="92" rx="12" fill="url(#cardGrad)" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="151" y="251" text-anchor="middle" fill="#ede9fe" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">CLI &amp; Python Async API</text>
+  <text x="151" y="273" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">soundsticks5-rgb --demo / --color</text>
+  <text x="151" y="295" text-anchor="middle" fill="#c4b5fd" font-family="Consolas, monospace" font-size="12">Theme 0x10..0x15 · 24-bit RGB</text>
+
+  <!-- Center Column: Bridge + Adapter -->
+  <rect x="330" y="106" width="286" height="208" rx="14" fill="url(#cardGrad)" stroke="#ffb870" stroke-width="1.8"/>
+  <text x="473" y="136" text-anchor="middle" fill="#fff7ed" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">soundsticks5-rgb Core</text>
+
+  <rect x="350" y="150" width="246" height="68" rx="9" fill="#0f172a" stroke="#334155"/>
+  <text x="473" y="172" text-anchor="middle" fill="#38bdf8" font-family="Consolas, monospace" font-size="12" font-weight="700">ddp_bridge.py (Virtual DDP)</text>
+  <text x="473" y="191" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11">≤ 6 Hz rate limit · O(1) latest slot · Δ ≥ 4</text>
+  <text x="473" y="207" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11">1.0s blackout OFF/ON · #FFB870 restore</text>
+
+  <rect x="350" y="230" width="246" height="68" rx="9" fill="#0f172a" stroke="#334155"/>
+  <text x="473" y="252" text-anchor="middle" fill="#fbbf24" font-family="Consolas, monospace" font-size="12" font-weight="700">ble.py (Strict Whitelist Guard)</text>
+  <text x="473" y="271" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11">Only aa 31 00 &amp; verified aa 33 frames</text>
+  <text x="473" y="287" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11">0xFDDF RPA scan + WinRT ExtAdv fallback</text>
+
+  <!-- Right Column: Hardware -->
+  <rect x="680" y="106" width="244" height="208" rx="14" fill="url(#cardGrad)" stroke="#34d399" stroke-width="1.8"/>
+  <circle cx="802" cy="176" r="36" fill="none" stroke="url(#rgbGrad)" stroke-width="5" filter="url(#glow)"/>
+  <circle cx="802" cy="176" r="18" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="802" y="236" text-anchor="middle" fill="#ecfdf5" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Harman Kardon</text>
+  <text x="802" y="256" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">SoundSticks 5</text>
+  <text x="802" y="280" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">BLE GATT · Write No-Resp</text>
+  <text x="802" y="298" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">Notify: aa 32 / aa 00 02 33 00</text>
+
+  <!-- Arrows -->
+  <path d="M 266 152 L 326 178" stroke="#38bdf8" stroke-width="2.5" fill="none"/>
+  <polygon points="328,179 318,171 315,180" fill="#38bdf8"/>
+
+  <path d="M 266 268 L 326 264" stroke="#a78bfa" stroke-width="2.5" fill="none"/>
+  <polygon points="328,264 318,259 318,269" fill="#a78bfa"/>
+
+  <path d="M 616 210 L 676 210" stroke="#34d399" stroke-width="2.8" fill="none"/>
+  <polygon points="678,210 667,204 667,216" fill="#34d399"/>
+
+  <text x="480" y="342" text-anchor="middle" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+    github.com/xie290526066-byte/soundsticks5-rgb · Non-Commercial Personal Use &amp; Modification License
+  </text>
+</svg>

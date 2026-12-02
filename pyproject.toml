@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soundsticks5-rgb"
+version = "0.1.0"
+description = "Open-source BLE GATT RGB controller and Virtual DDP-to-BLE bridge for Harman Kardon SoundSticks 5"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Non-Commercial Personal Use & Modification License" }
+keywords = ["harman-kardon", "soundsticks-5", "ble", "rgb", "ddp", "artemis-rgb", "wled", "ambient-lighting"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Home Automation",
+    "Topic :: System :: Hardware",
+]
+dependencies = [
+    "bleak>=2.0.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+soundsticks5-rgb = "soundsticks5_rgb.ble:main"
+soundsticks5-ddp = "soundsticks5_rgb.ddp_bridge:main"
+
+[tool.setuptools.packages.find]
+include = ["soundsticks5_rgb*"]

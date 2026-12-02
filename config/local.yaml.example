@@ -1,0 +1,7 @@
+# Machine-local configuration template for soundsticks5-rgb.
+# Copy this file to `config/local.yaml` (gitignored) and replace the placeholder
+# with your SoundSticks 5 Bluetooth Classic MAC address if you want fast 0xFDDF
+# advertisement matching (optional — name-based discovery works out of the box).
+
+soundsticks_5:
+  classic_mac: "XX:XX:XX:XX:XX:XX"
